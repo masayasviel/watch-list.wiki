@@ -16,6 +16,7 @@
 - ホスティング先: AWS
 - フロント: Next.js
   - https://mantine.dev/
+    - マテリアルデザイン寄りで
   - S3
   - Cloud Flont
   - Route 53
